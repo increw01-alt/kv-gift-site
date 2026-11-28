@@ -1,18 +1,20 @@
 {
   "run_id": "46179096153",
   "date_kst": "2026-11-29",
-  "board": null,
+  "board": "gc_information",
   "topic": null,
-  "status": "generating",
+  "status": "held",
   "url": null,
-  "holdReason": null,
+  "holdReason": "topic_duplicate",
   "trigger_event": "workflow_dispatch",
   "trigger_source": "cloudflare_cron",
   "scheduled_at": "2026-11-28T19:02:54.000Z",
-  "publication": "생성 시도 예약, 중단 시 사용량은 실행 Artifact 확인",
+  "publication": "게시하지 않음",
   "review": {
     "approved": false,
-    "issues": []
+    "issues": [
+      "주제 사전 검수 보류: 두 후보 모두 기존 공개 글이 이미 해결한 질문과 절차를 다시 설명합니다. 0번은 컬쳐랜드 상품권의 상품명·발행사 구분과 화면 비교, 확인 체크리스트 작성까지 /board/purchase/2568과 /board/gc_tip/30이 이미 다뤘고, 1번도 할인 혜택 적용 여부와 주문 내역 분리 확인, 취소 처리 점검을 /board/gc_information/7과 /board/gc_tip/37이 이미 해결했습니다. 이번 후보들만의 새 판단 기준이나 기존 답으로는 처리되지 않는 구체적 해결 내용이 확인되지 않아 보류가 맞습니다. / 0번은 /board/purchase/2568이 이미 다룬 ‘컬쳐랜드 상품권의 명칭과 발행사를 구매 전 어떻게 구분할지’라는 질문과 /board/gc_tip/30의 ‘비슷한 이름의 상품권을 상품명과 발행사, 사용 안내로 어떻게 가릴지’와 같은 해결 절차를 반복합니다. 실제 상품명과 발행사를 비교하는 체크리스트와 구매 전 확인 항목도 기존 글의 답을 그대로 확장한 수준이라 새 해결 내용이 없습니다. / 1번은 /board/gc_information/7이 이미 다룬 ‘상품권 결제 취소 후 카드 실적과 할인 혜택 반영 상태를 어떻게 확인할지’와 /board/gc_tip/37의 ‘결제일과 청구일이 다를 때 기록을 어떻게 대조할지’와 중복됩니다. 할인 혜택 적용 여부와 주문 내역 분리 점검, 취소 처리 확인이라는 핵심 질문이 기존 글과 같아 추가로 필요한 판단이나 행동 차이가 확인되지 않습니다."
+    ]
   },
   "api_usage": {
     "run_id": "46179096153",
@@ -22,15 +24,137 @@
       "daily_limit": 10,
       "daily_attempt_limit": 15,
       "follow_schedule": true,
-      "attempt_started_at": "2026-11-29T04:03:46.303553+09:00"
+      "attempt_started_at": "2026-11-29T04:03:46.303553+09:00",
+      "topic_pool_update": {
+        "board": "gc_information",
+        "pending": [],
+        "supply": {
+          "version": 2,
+          "remainingAssignments": 0,
+          "selectedAssignments": [],
+          "coverageRecords": 948,
+          "coverageArticles": 158,
+          "stalePendingRemoved": 0,
+          "directionIds": [
+            "gc_information-59dfa4f23c",
+            "gc_information-46cb893488",
+            "gc_information-7522ac652e",
+            "gc_information-603f97842d"
+          ]
+        }
+      },
+      "rejected_topic_plans": [
+        {
+          "topic": "컬쳐랜드 상품권 선택 시 상품명과 발행사 정확히 구별하는 방법",
+          "source_id": "culture-product",
+          "reader_problem": "컬쳐랜드 관련 상품권이 다양해 상품명, 발행사, 사용 안내가 헷갈려 적합한 상품을 고르기 어렵다",
+          "distinct_angle": "기존 글은 단순 종류별 안내이지만, 이번 글은 실제 상품권 화면과 명칭 간 차이를 예시로 보여 주며 독자가 직접 구분 체크리스트 작성법을 익히도록 구성",
+          "reader_situation": "컬쳐랜드 상품권 구매 전 여러 종류와 발행사를 비교하여 자신에게 맞는 상품을 현명하게 선택하려는 독자",
+          "deliverable": "실제 상품명과 발행사 비교 체크리스트, 상품권 구매 전 확인할 명칭 및 안내 문구 정리본, 독자의 상품권 구분식 작성용 템플릿",
+          "task_id": "",
+          "direction_id": "gc_information-59dfa4f23c",
+          "outline": [
+            "컬쳐랜드 상품권 종류와 주요 발행사 소개 및 명칭 확인법",
+            "상품권 화면 및 안내에서 상품명과 발행사 직접 구분하는 실제 사례 분석",
+            "구분 체크리스트 작성법과 상품권 구매 전 활용 단계별 점검 절차"
+          ]
+        },
+        {
+          "topic": "할인받은 상품권 결제 취소 시 혜택과 주문 내역 분리 확인법",
+          "source_id": "refund-benefit",
+          "reader_problem": "할인 혜택이 적용된 상품권 결제 취소 때 혜택 반영과 주문 내용 확인을 별도로 해야 하는 절차가 명확하지 않아 착오 발생",
+          "distinct_angle": "기존 자료는 일반 안내 수준인데, 이번 글은 혜택 적용 여부 판단 절차와 주문 내역별 취소 처리 과정을 별도 확인하는 실습 양식 제공으로 차별화",
+          "reader_situation": "할인 혜택을 받은 상품권 결제 후 취소 절차를 진행하며 혜택 반환 여부와 주문 세부 내용을 따로 점검하려는 사용자",
+          "deliverable": "할인 혜택 적용 유무 점검 리스트, 주문 내역별 취소 처리 확인 양식, 혜택과 주문 내역 분리 점검 절차 문서",
+          "task_id": "",
+          "direction_id": "gc_information-7522ac652e",
+          "outline": [
+            "할인 혜택 적용 항목과 범위 구체 점검법 정리",
+            "주문 내역 및 혜택 부분별 취소 처리 결과 별도 확인하기",
+            "혜택과 주문 내용 분리 점검용 실습 양식 작성법과 적용 단계별 안내"
+          ]
+        }
+      ]
     },
-    "status": "in_progress",
-    "records": [],
+    "status": "completed",
+    "records": [
+      {
+        "kind": "topic",
+        "model": "gpt-4.1-mini",
+        "usage": {
+          "input_tokens": 15678,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 1063,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 16741
+        },
+        "estimated_usd": 0.007972,
+        "rates_usd_per_million_tokens": {
+          "input": 0.4,
+          "cached": 0.1,
+          "output": 1.6
+        },
+        "price_checked_on": "2026-10-20",
+        "price_source": "https://developers.openai.com/api/docs/pricing",
+        "recorded_at_utc": "2026-11-28T19:04:04.333150+00:00"
+      },
+      {
+        "kind": "review",
+        "model": "gpt-5.4-mini",
+        "usage": {
+          "input_tokens": 19299,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 566,
+          "output_tokens_details": {
+            "reasoning_tokens": 151
+          },
+          "total_tokens": 19865
+        },
+        "estimated_usd": 0.01702125,
+        "rates_usd_per_million_tokens": {
+          "input": 0.75,
+          "cached": 0.075,
+          "output": 4.5
+        },
+        "price_checked_on": "2026-10-21",
+        "price_source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "recorded_at_utc": "2026-11-28T19:04:08.984443+00:00"
+      }
+    ],
     "request_tracking_version": 1,
-    "requests": [],
-    "accounting_status": "in_progress",
-    "known_subtotal_usd": 0,
-    "estimated_total_usd": null,
+    "requests": [
+      {
+        "kind": "topic",
+        "model": "gpt-4.1-mini",
+        "started_at_utc": "2026-11-28T19:03:49.302044+00:00",
+        "usage_record_index": 0
+      },
+      {
+        "kind": "review",
+        "model": "gpt-5.4-mini",
+        "started_at_utc": "2026-11-28T19:04:04.762055+00:00",
+        "usage_record_index": 1
+      }
+    ],
+    "accounting_status": "complete",
+    "known_subtotal_usd": 0.02499325,
+    "estimated_total_usd": 0.02499325,
     "note": "단가 기준일은 price_checked_on. 실제 청구액 아님. 세금·환전 제외. 응답 없는 요청은 비용 확인 불가."
   }
 }

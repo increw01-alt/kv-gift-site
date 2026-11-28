@@ -676,8 +676,8 @@
       "run_id": "46029498486"
     }
   ],
-  "last_board": "purchase",
-  "last_run_id": "46167924099",
+  "last_board": "gc_information",
+  "last_run_id": "46179096153",
   "source_topic_attempts": [
     {
       "source_id": "barcode-privacy",
@@ -1445,6 +1445,22 @@
       "topic": "선물용 상품권 선택 시 받는 사람 사용 환경과 기기 배려하기",
       "date_kst": "2026-11-29",
       "run_id": "46167924099",
+      "status": "held"
+    },
+    {
+      "source_id": "culture-product",
+      "board": "gc_information",
+      "topic": "컬쳐랜드 상품권 선택 시 상품명과 발행사 정확히 구별하는 방법",
+      "date_kst": "2026-11-29",
+      "run_id": "46179096153",
+      "status": "held"
+    },
+    {
+      "source_id": "refund-benefit",
+      "board": "gc_information",
+      "topic": "할인받은 상품권 결제 취소 시 혜택과 주문 내역 분리 확인법",
+      "date_kst": "2026-11-29",
+      "run_id": "46179096153",
       "status": "held"
     }
   ]
