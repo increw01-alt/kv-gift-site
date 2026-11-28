@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T23:13:33.533358+00:00",
+  "generatedAt": "2026-11-28T23:13:56.713756+00:00",
   "coverageStart": "2026-10-19",
   "timezone": "Asia/Seoul",
   "records": [
@@ -8059,14 +8059,14 @@
       "runId": "46200502743",
       "dateKst": "2026-11-29",
       "dateBasis": "run_day",
-      "status": "generating",
-      "board": null,
+      "status": "held",
+      "board": "general_notice",
       "topic": null,
       "url": null,
       "publicVerifiedAt": null,
       "source": "cloudflare_cron",
-      "estimatedUsd": null,
-      "knownSubtotalUsd": 0
+      "estimatedUsd": 0.0264655,
+      "knownSubtotalUsd": 0.0264655
     },
     {
       "id": "post:purchase:2561",
@@ -30520,13 +30520,24 @@
     {
       "entryId": "run:46200502743",
       "dateKst": "2026-11-29",
-      "recordedAt": null,
-      "kind": "unrecorded",
-      "estimatedUsd": null,
-      "knownSubtotalUsd": 0,
-      "requests": 0,
-      "inputTokens": null,
-      "outputTokens": null
+      "recordedAt": "2026-11-28T23:13:51.432540+00:00",
+      "kind": "topic",
+      "estimatedUsd": 0.008374,
+      "knownSubtotalUsd": 0.008374,
+      "requests": 1,
+      "inputTokens": 15731,
+      "outputTokens": 1301
+    },
+    {
+      "entryId": "run:46200502743",
+      "dateKst": "2026-11-29",
+      "recordedAt": "2026-11-28T23:13:56.414867+00:00",
+      "kind": "review",
+      "estimatedUsd": 0.0180915,
+      "knownSubtotalUsd": 0.0180915,
+      "requests": 1,
+      "inputTokens": 20450,
+      "outputTokens": 612
     },
     {
       "entryId": "post:purchase:2561",
