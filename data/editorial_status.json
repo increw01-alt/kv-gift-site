@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T21:08:47.761684+00:00",
+  "generatedAt": "2026-11-28T21:09:37.582539+00:00",
   "dateKst": "2026-11-29",
   "dailyTarget": 10,
   "attemptLimit": 15,
   "published": 0,
   "verified": 0,
   "attempts": 5,
-  "held": 4,
+  "held": 5,
   "errors": 0,
-  "knownSubtotalUsd": 0.0757253,
-  "estimatedTotalUsd": null,
+  "knownSubtotalUsd": 0.1224459,
+  "estimatedTotalUsd": 0.1224459,
   "records": [
     {
       "runId": "46159120058",
@@ -66,21 +66,21 @@
     },
     {
       "runId": "46189983325",
-      "status": "generating",
-      "board": null,
-      "topic": null,
+      "status": "held",
+      "board": "sale",
+      "topic": "실물 상품권 여러 장 세기 중단 시 물리적 구역 구분과 재집계 절차",
       "url": null,
       "triggerEvent": "workflow_dispatch",
       "triggerSource": "cloudflare_cron",
       "scheduledAt": "2026-11-28T21:07:54.000Z",
       "publicVerifiedAt": null,
-      "estimatedUsd": null,
-      "knownSubtotalUsd": 0
+      "estimatedUsd": 0.0467206,
+      "knownSubtotalUsd": 0.0467206
     }
   ],
   "topicRetry": {
-    "consecutiveTopicHolds": 0,
-    "retryAfter": null,
-    "cooldownMinutes": 0
+    "consecutiveTopicHolds": 5,
+    "retryAfter": "2026-11-29T08:08:47.426158+09:00",
+    "cooldownMinutes": 120
   }
 }
