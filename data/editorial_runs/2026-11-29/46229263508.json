@@ -1,18 +1,20 @@
 {
   "run_id": "46229263508",
   "date_kst": "2026-11-29",
-  "board": null,
+  "board": "gc_tip",
   "topic": null,
-  "status": "generating",
+  "status": "held",
   "url": null,
-  "holdReason": null,
+  "holdReason": "topic_duplicate",
   "trigger_event": "workflow_dispatch",
   "trigger_source": "cloudflare_cron",
   "scheduled_at": "2026-11-29T05:27:54.000Z",
-  "publication": "생성 시도 예약, 중단 시 사용량은 실행 Artifact 확인",
+  "publication": "게시하지 않음",
   "review": {
     "approved": false,
-    "issues": []
+    "issues": [
+      "주제 사전 검수 보류: 두 후보 모두 기존 공개 글이 이미 해결한 질문과 절차를 다시 설명하는 수준이라 새로 추가되는 구체적 해결 내용이 확인되지 않았습니다. 0번은 /board/gc_information/6이 이미 다룬 상품권 구매 시 카드 실적과 이벤트 실적의 차이와 확인 방법을 질문·답변 형태로 재구성했을 뿐이고, 1번은 /board/general_notice/52가 이미 다룬 구매 전 할인 적용 제외 조건과 사전 확인 절차를 거의 그대로 반복합니다. 기존 답만으로 이번 문제를 처리할 수 있어 중복으로 보류합니다. / 0번은 /board/gc_information/6에서 이미 해결한 ‘상품권 결제 시 카드 실적과 이벤트 실적의 차이를 어떻게 구분하고, 각각 어디에 확인해야 하는가’라는 질문과 해결 단계를 반복합니다. 자주 묻는 질문 형식과 점검표를 추가했지만, 카드사 안내와 행사 주최자 안내를 나눠 확인하라는 기존 답을 넘어서는 새 판단 기준이 없습니다. / 1번은 /board/general_notice/52에서 이미 다룬 ‘구매 전에 할인 쿠폰과 상품권 결제의 제외 조건, 행사 기간, 적용 여부를 어떻게 확인할 것인가’라는 질문과 겹칩니다. 쿠폰·상품권 조합이라는 표현만 다를 뿐, 사전 확인 항목과 문의 절차가 같아 새로 해결되는 문제가 없습니다."
+    ]
   },
   "api_usage": {
     "run_id": "46229263508",
@@ -22,15 +24,137 @@
       "daily_limit": 10,
       "daily_attempt_limit": 15,
       "follow_schedule": true,
-      "attempt_started_at": "2026-11-29T14:28:39.109157+09:00"
+      "attempt_started_at": "2026-11-29T14:28:39.109157+09:00",
+      "topic_pool_update": {
+        "board": "gc_tip",
+        "pending": [],
+        "supply": {
+          "version": 2,
+          "remainingAssignments": 0,
+          "selectedAssignments": [],
+          "coverageRecords": 961,
+          "coverageArticles": 158,
+          "stalePendingRemoved": 0,
+          "directionIds": [
+            "gc_tip-67b3e3310b",
+            "gc_tip-41d96debcf",
+            "gc_tip-f74ea4ac7c",
+            "gc_tip-84c7f844a6"
+          ]
+        }
+      },
+      "rejected_topic_plans": [
+        {
+          "topic": "상품권 구매 시 카드 실적·이벤트 실적 관련 자주 묻는 질문 정리",
+          "source_id": "",
+          "reader_problem": "상품권을 카드로 결제할 때 카드 실적에 인정되는지와 별도로 이벤트 실적 인정이 어떻게 다른지 불명확해서 궁금한 점이 많으나, 기존 안내들이 산발적이고 중복 정보여서 혼란스러운 상황",
+          "distinct_angle": "자료 ID 없이, 독자가 실제 자주 묻는 관련 질문을 간결하게 정리해 실적 인정 개념별 차이와 주요 확인 포인트를 집중 설명하고, 실전에서 사용할 자기 점검 질문 리스트를 제공함",
+          "reader_situation": "상품권 결제 시 카드 실적과 이벤트 포인트 두 가지를 모두 이해하고 싶고, 각각에 대해 자주 묻는 구체적 질문과 답을 한 곳에서 효율적으로 확인하려는 독자",
+          "deliverable": "상품권 결제 카드 실적과 이벤트 실적 자주 묻는 질문 목록, 핵심 답변 요약, 실적 적용 여부 확인용 자기 점검 체크리스트",
+          "task_id": "",
+          "direction_id": "gc_tip-f74ea4ac7c",
+          "outline": [
+            "상품권 결제 시 카드 실적 인정 범위 관련 자주 묻는 질문과 답변 정리",
+            "이벤트 실적 인정 조건과 주의할 점에 관한 대표 질의 응답 수록",
+            "각 실적 인정 여부를 구분하는 데 도움 되는 자기 점검 질문과 활용법 안내"
+          ]
+        },
+        {
+          "topic": "쿠폰과 상품권 결제 시 할인 적용 제외 조건과 사전 확인 노하우",
+          "source_id": "",
+          "reader_problem": "구매 단계에서 할인 쿠폰 사용 가능 여부와 상품권 결제 시 쿠폰 할인 제외 조건을 미리 알기 어려워, 결제 실패 또는 혜택 누락 등 불편이 발생하는 문제",
+          "distinct_angle": "자료 별 질문을 넘어서, 구매 직전 단계에서 각 쿠폰과 상품권별로 제외 조건을 확인하는 실용적 행동과 활용 도구 중심으로, 사전에 손쉽게 분류 가능한 방법과 예외 상황 대응법을 안내함",
+          "reader_situation": "상품권으로 결제하면서 할인 쿠폰도 적용하려 하지만, 서로 배제되는 조건을 구매 전에 확인하고 꼼꼼히 비교해 문제 발생을 예방하려는 개인 소비자나 쇼핑 담당자",
+          "deliverable": "할인 쿠폰과 상품권 결제 시 제외 조건 분류표, 구매 전 쿠폰·상품권별 적용 가능 여부 판별용 점검 목록, 구매 전후 할인 조건 누락 방지 행동 가이드",
+          "task_id": "",
+          "direction_id": "gc_tip-67b3e3310b",
+          "outline": [
+            "주요 쿠폰 종류별로 상품권 결제 시 제외되는 조건을 정리하기",
+            "구매 직전 할인을 적용할 쿠폰과 상품권 조건을 사전 확인하는 방법 배우기",
+            "예외 상황 발생 시 쇼핑몰·카드사 공지 확인과 문의 절차 수행법 익히기"
+          ]
+        }
+      ]
     },
-    "status": "in_progress",
-    "records": [],
+    "status": "completed",
+    "records": [
+      {
+        "kind": "topic",
+        "model": "gpt-4.1-mini",
+        "usage": {
+          "input_tokens": 15970,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 1279,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 17249
+        },
+        "estimated_usd": 0.0084344,
+        "rates_usd_per_million_tokens": {
+          "input": 0.4,
+          "cached": 0.1,
+          "output": 1.6
+        },
+        "price_checked_on": "2026-10-20",
+        "price_source": "https://developers.openai.com/api/docs/pricing",
+        "recorded_at_utc": "2026-11-29T05:28:56.668765+00:00"
+      },
+      {
+        "kind": "review",
+        "model": "gpt-5.4-mini",
+        "usage": {
+          "input_tokens": 17463,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 525,
+          "output_tokens_details": {
+            "reasoning_tokens": 172
+          },
+          "total_tokens": 17988
+        },
+        "estimated_usd": 0.01545975,
+        "rates_usd_per_million_tokens": {
+          "input": 0.75,
+          "cached": 0.075,
+          "output": 4.5
+        },
+        "price_checked_on": "2026-10-21",
+        "price_source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "recorded_at_utc": "2026-11-29T05:29:01.011681+00:00"
+      }
+    ],
     "request_tracking_version": 1,
-    "requests": [],
-    "accounting_status": "in_progress",
-    "known_subtotal_usd": 0,
-    "estimated_total_usd": null,
+    "requests": [
+      {
+        "kind": "topic",
+        "model": "gpt-4.1-mini",
+        "started_at_utc": "2026-11-29T05:28:41.970427+00:00",
+        "usage_record_index": 0
+      },
+      {
+        "kind": "review",
+        "model": "gpt-5.4-mini",
+        "started_at_utc": "2026-11-29T05:28:57.248242+00:00",
+        "usage_record_index": 1
+      }
+    ],
+    "accounting_status": "complete",
+    "known_subtotal_usd": 0.02389415,
+    "estimated_total_usd": 0.02389415,
     "note": "단가 기준일은 price_checked_on. 실제 청구액 아님. 세금·환전 제외. 응답 없는 요청은 비용 확인 불가."
   }
 }
