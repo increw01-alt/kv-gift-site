@@ -1,18 +1,20 @@
 {
   "run_id": "46294427932",
   "date_kst": "2026-11-30",
-  "board": null,
-  "topic": null,
-  "status": "generating",
+  "board": "purchase",
+  "topic": "신뢰 기반 설명과 광고 평가 표현 구분하는 상품권 정보 읽기",
+  "status": "held",
   "url": null,
-  "holdReason": null,
+  "holdReason": "body_duplicate",
   "trigger_event": "workflow_dispatch",
   "trigger_source": "cloudflare_cron",
   "scheduled_at": "2026-11-29T18:17:54.000Z",
-  "publication": "생성 시도 예약, 중단 시 사용량은 실행 Artifact 확인",
+  "publication": "게시하지 않음",
   "review": {
     "approved": false,
-    "issues": []
+    "issues": [
+      "본문 검수 보류: 상품권 설명문에서 사실과 광고·평가 문구를 구분하는 방법을 다루며, 기존의 ‘문의 기록에서 사실과 결과를 나누는 법’이나 ‘추천 문구와 확인 가능한 근거를 나눠 읽는 법’과 핵심 질문과 판단 절차가 거의 같습니다. / 본문의 해결 방식이 ‘근거 있는 문장은 믿고 평가 문구는 판매처에 확인하라’는 일반 원칙 반복에 머물러 있어, 새 상황에서 필요한 별도의 판단 도구나 예시가 충분히 드러나지 않습니다. / 예시로 든 문장도 사용처·조건 확인처럼 이미 다른 안내 글에서 다룬 확인 질문과 겹쳐, 이번 글만의 독자적 해결 결과가 약합니다."
+    ]
   },
   "api_usage": {
     "run_id": "46294427932",
@@ -22,15 +24,285 @@
       "daily_limit": 10,
       "daily_attempt_limit": 15,
       "follow_schedule": true,
-      "attempt_started_at": "2026-11-30T03:18:34.869020+09:00"
+      "attempt_started_at": "2026-11-30T03:18:34.869020+09:00",
+      "topic_pool_update": {
+        "board": "purchase",
+        "pending": [
+          {
+            "topic": "취향을 미리 묻지 않고 선물용 상품권 조건 파악하기",
+            "source_id": "",
+            "task_id": "",
+            "reader_problem": "선물용 상품권 구매 전 받는 이의 필수 취향과 조건을 최소 질문으로 파악하고 싶으나, 지나친 질문이 선물의 놀라움을 해치지 않을지 고민하는 상황임",
+            "distinct_angle": "기존의 일반적인 취향 질문법 대신 답변 유도 없이 필수 조건을 추론하는 평가 기준과 대화법을 구체적으로 제시함",
+            "outline": [
+              "선물용 최소 필수 조건 목록과 우선순위 정하기",
+              "답변 유도 없이 필수 조건 추론 가능한 질문 문장 만들기",
+              "조건 추론과 점검을 위한 평가 기준 및 실행 점검법 익히기"
+            ],
+            "reader_situation": "선물용 상품권을 선택하면서 최소한의 정보를 미리 파악해 실패를 줄이고 싶지만 질문 범위와 핵심 질문 구성이 막막한 구매자",
+            "deliverable": "필수 조건 중심 질문 목록, 답변 없이 조건 추론 가능한 평가 기준표, 질문 유도 최소화하는 단계별 대화법 실천 가이드",
+            "direction_id": "purchase-efaa383692"
+          }
+        ],
+        "supply": {
+          "version": 2,
+          "remainingAssignments": 0,
+          "selectedAssignments": [],
+          "coverageRecords": 980,
+          "coverageArticles": 159,
+          "stalePendingRemoved": 0,
+          "directionIds": [
+            "purchase-be34e189f7",
+            "purchase-efaa383692",
+            "purchase-6bf9948129",
+            "purchase-6f6d6db65b"
+          ]
+        }
+      },
+      "rejected_topic_plans": [
+        {
+          "topic": "상품권 구매 시 양보 불가 필수 조건 우선 적용과 후보 체계적 제거",
+          "source_id": "",
+          "reader_problem": "조건 충돌로 모두 만족 어려운 상황에서 중요한 필수 조건을 먼저 확정하고 체계적으로 후보를 제거하는 실질적 절차가 없어 혼란스러운 구매자 문제",
+          "distinct_angle": "기존 조건 분류와 비교 안내를 넘어서 후보 제거 과정 기록 양식과 체계적 판단 매뉴얼을 단계별로 제공하여 실무 적용을 지원함",
+          "reader_situation": "복합 조건 충돌 속에서 필수 조건부터 명확히 하고 후보군을 줄여 명확한 구매 결정을 하려는 상품권 구매자",
+          "deliverable": "필수·우대 조건 분류표, 후보 제거 과정 기록 양식, 단계별 후보 판단 및 제거 실행 매뉴얼과 사례",
+          "task_id": "",
+          "direction_id": "purchase-6f6d6db65b",
+          "outline": [
+            "구매 후보 조건별 희망 사항과 충돌 상황 정리하기",
+            "필수 조건 선별과 정의 후 후보군 우선 제거 절차 수행하기",
+            "과정 기록 양식 작성 및 후보별 제거 판단 근거 문서화하기"
+          ]
+        }
+      ],
+      "topic_plan": {
+        "topic": "신뢰 기반 설명과 광고 평가 표현 구분하는 상품권 정보 읽기",
+        "source_id": "",
+        "reader_problem": "상품권 관련 광고나 설명에서 신뢰할 만한 근거가 있는 정보와 평가·홍보 문구를 구분하기 어려워 혼란스러운 이용자 문제",
+        "distinct_angle": "일반 안내와 달리 구체적인 비교 기준과 신뢰 수준별 평가 방법을 유형별 예시와 함께 제시하여 독자가 직접 판단 근거를 만드는 과정에 집중함",
+        "reader_situation": "상품권 선택 시 광고 문구와 설명 내용 중 무엇이 객관적 사실이고 무엇이 평가 표현인지 구분해 합리적 구매를 하고자 하는 소비자",
+        "deliverable": "정보 신뢰 등급 분류표, 신뢰 기반 평가 포인트 체크리스트, 광고 표현 구별 실습용 예시와 판단 결과 도출 가이드",
+        "task_id": "",
+        "direction_id": "purchase-be34e189f7",
+        "outline": [
+          "상품권 설명과 광고 문구의 표현 유형 분석 및 구분 기준 설정하기",
+          "신뢰할 수 있는 정보와 평가 표현 판별 체크리스트 작성하기",
+          "여러 예시를 통해 신뢰 수준 평가 및 광고 표현 식별 연습하기"
+        ],
+        "novelty_reason": "가장 가까운 기존 글은 /board/gc_information/21처럼 ‘사실 기록과 의견 기록을 나누는 법’인데, 이번 후보는 상품권 설명문과 광고 문구를 읽을 때 근거가 있는 정보와 평가·홍보 표현을 구별하는 독립된 판단 문제를 다룹니다. 문의 기록 정리와 달리, 독자가 실제 판매 문구를 보고 어떤 주장까지 믿고 어떤 부분은 보류해야 하는지 판단하는 도구를 추가로 제시하므로 새 방향성이 있습니다.",
+        "screen_rejections": [
+          "1번은 /board/purchase/2581이 이미 해결한 ‘필수 조건을 먼저 정하고 맞지 않는 후보를 제거하는 방법’과 같은 절차를 반복합니다. 조건 분류, 후보 제외, 기록 양식까지 해결 단계가 같아 새 판단 기준이 없습니다."
+        ],
+        "writing_brief": {
+          "compared_paths": [
+            "/board/gc_information/21",
+            "/board/gc_information/16",
+            "/board/sale/3692"
+          ],
+          "gap": "기존 글들은 문의 기록이나 주문 조건처럼 이미 정해진 항목을 나누는 데 집중합니다. 이번 글은 상품권 소개문에서 사실인지 평가인지부터 가려야 하며, 근거가 제시된 주장만 남기고 나머지는 보류하는 읽기 기준이 필요합니다. 독자가 문구의 근거 수준을 스스로 판별해 구매 판단에 쓰도록 돕는 점이 차이입니다.",
+          "example": "상품권 설명에 사용처가 넓다고 쓰여 있지만 실제 조건 설명이 함께 없고, 후기형 표현만 많은 경우처럼, 근거가 있는 항목과 홍보 문장을 함께 볼 때 판단이 흔들리는 상황을 가정합니다.",
+          "result": "독자는 문구를 사실, 조건, 평가로 나누어 읽고, 구매 전 확인할 질문을 따로 정리할 수 있습니다. 무엇을 믿고 무엇을 다시 확인해야 하는지 판단 기준이 남습니다.",
+          "section_actions": [
+            "설명문에서 사실로 확인되는 문장과 홍보성 표현을 먼저 나누어 적고, 각각의 근거 유무를 비교한다.",
+            "조건이나 제한이 드러나지 않는 주장에는 바로 결론을 내리지 말고, 확인이 필요한 항목으로 따로 표시한다.",
+            "판단이 애매한 문구는 판매처에 다시 물을 질문으로 바꿔 적고, 답변이 와야 확정할 항목으로 남긴다."
+          ]
+        }
+      },
+      "board": "purchase",
+      "topic": "신뢰 기반 설명과 광고 평가 표현 구분하는 상품권 정보 읽기",
+      "source_reference": {
+        "kind": "anonymized_question_signals",
+        "checked_at": "2026-11-29T15:33:35Z",
+        "source_modified_at": "2026-10-23T03:18:53.766Z",
+        "source_sha256": "e381e21d233e3b572a165443ba4227fcdb4a7f1c2a5c518e3b261496b297fc71"
+      }
     },
-    "status": "in_progress",
-    "records": [],
+    "status": "completed",
+    "records": [
+      {
+        "kind": "topic",
+        "model": "gpt-4.1-mini",
+        "usage": {
+          "input_tokens": 16040,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 1065,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 17105
+        },
+        "estimated_usd": 0.00812,
+        "rates_usd_per_million_tokens": {
+          "input": 0.4,
+          "cached": 0.1,
+          "output": 1.6
+        },
+        "price_checked_on": "2026-10-20",
+        "price_source": "https://developers.openai.com/api/docs/pricing",
+        "recorded_at_utc": "2026-11-29T18:18:56.884746+00:00"
+      },
+      {
+        "kind": "review",
+        "model": "gpt-5.4-mini",
+        "usage": {
+          "input_tokens": 25300,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 850,
+          "output_tokens_details": {
+            "reasoning_tokens": 299
+          },
+          "total_tokens": 26150
+        },
+        "estimated_usd": 0.0228,
+        "rates_usd_per_million_tokens": {
+          "input": 0.75,
+          "cached": 0.075,
+          "output": 4.5
+        },
+        "price_checked_on": "2026-10-21",
+        "price_source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "recorded_at_utc": "2026-11-29T18:19:03.888174+00:00"
+      },
+      {
+        "kind": "text",
+        "model": "gpt-4.1-mini",
+        "usage": {
+          "input_tokens": 3359,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 441,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 3800
+        },
+        "estimated_usd": 0.0020492,
+        "rates_usd_per_million_tokens": {
+          "input": 0.4,
+          "cached": 0.1,
+          "output": 1.6
+        },
+        "price_checked_on": "2026-10-20",
+        "price_source": "https://developers.openai.com/api/docs/pricing",
+        "recorded_at_utc": "2026-11-29T18:19:10.930225+00:00"
+      },
+      {
+        "kind": "editing",
+        "model": "gpt-4.1-mini",
+        "usage": {
+          "input_tokens": 8926,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 509,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 9435
+        },
+        "estimated_usd": 0.0043848,
+        "rates_usd_per_million_tokens": {
+          "input": 0.4,
+          "cached": 0.1,
+          "output": 1.6
+        },
+        "price_checked_on": "2026-10-20",
+        "price_source": "https://developers.openai.com/api/docs/pricing",
+        "recorded_at_utc": "2026-11-29T18:19:17.176171+00:00"
+      },
+      {
+        "kind": "review",
+        "model": "gpt-5.4-mini",
+        "usage": {
+          "input_tokens": 21277,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 611,
+          "output_tokens_details": {
+            "reasoning_tokens": 211
+          },
+          "total_tokens": 21888
+        },
+        "estimated_usd": 0.01870725,
+        "rates_usd_per_million_tokens": {
+          "input": 0.75,
+          "cached": 0.075,
+          "output": 4.5
+        },
+        "price_checked_on": "2026-10-21",
+        "price_source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "recorded_at_utc": "2026-11-29T18:19:23.623805+00:00"
+      }
+    ],
     "request_tracking_version": 1,
-    "requests": [],
-    "accounting_status": "in_progress",
-    "known_subtotal_usd": 0,
-    "estimated_total_usd": null,
+    "requests": [
+      {
+        "kind": "topic",
+        "model": "gpt-4.1-mini",
+        "started_at_utc": "2026-11-29T18:18:37.691037+00:00",
+        "usage_record_index": 0
+      },
+      {
+        "kind": "review",
+        "model": "gpt-5.4-mini",
+        "started_at_utc": "2026-11-29T18:18:57.335983+00:00",
+        "usage_record_index": 1
+      },
+      {
+        "kind": "text",
+        "model": "gpt-4.1-mini",
+        "started_at_utc": "2026-11-29T18:19:03.891484+00:00",
+        "usage_record_index": 2
+      },
+      {
+        "kind": "editing",
+        "model": "gpt-4.1-mini",
+        "started_at_utc": "2026-11-29T18:19:11.874267+00:00",
+        "usage_record_index": 3
+      },
+      {
+        "kind": "review",
+        "model": "gpt-5.4-mini",
+        "started_at_utc": "2026-11-29T18:19:18.587377+00:00",
+        "usage_record_index": 4
+      }
+    ],
+    "accounting_status": "complete",
+    "known_subtotal_usd": 0.05606125,
+    "estimated_total_usd": 0.05606125,
     "note": "단가 기준일은 price_checked_on. 실제 청구액 아님. 세금·환전 제외. 응답 없는 요청은 비용 확인 불가."
   }
 }

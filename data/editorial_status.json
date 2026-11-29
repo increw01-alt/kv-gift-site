@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T18:18:35.202225+00:00",
+  "generatedAt": "2026-11-29T18:19:23.960116+00:00",
   "dateKst": "2026-11-30",
   "dailyTarget": 10,
   "attemptLimit": 15,
   "published": 1,
   "verified": 1,
   "attempts": 5,
-  "held": 2,
+  "held": 3,
   "errors": 1,
-  "knownSubtotalUsd": 0.2115696,
-  "estimatedTotalUsd": null,
+  "knownSubtotalUsd": 0.26763085,
+  "estimatedTotalUsd": 0.26763085,
   "records": [
     {
       "runId": "46277613982",
@@ -66,21 +66,21 @@
     },
     {
       "runId": "46294427932",
-      "status": "generating",
-      "board": null,
-      "topic": null,
+      "status": "held",
+      "board": "purchase",
+      "topic": "신뢰 기반 설명과 광고 평가 표현 구분하는 상품권 정보 읽기",
       "url": null,
       "triggerEvent": "workflow_dispatch",
       "triggerSource": "cloudflare_cron",
       "scheduledAt": "2026-11-29T18:17:54.000Z",
       "publicVerifiedAt": null,
-      "estimatedUsd": null,
-      "knownSubtotalUsd": 0
+      "estimatedUsd": 0.05606125,
+      "knownSubtotalUsd": 0.05606125
     }
   ],
   "topicRetry": {
-    "consecutiveTopicHolds": 0,
-    "retryAfter": null,
-    "cooldownMinutes": 0
+    "consecutiveTopicHolds": 2,
+    "retryAfter": "2026-11-30T04:18:34.869020+09:00",
+    "cooldownMinutes": 60
   }
 }

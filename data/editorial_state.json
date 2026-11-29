@@ -684,10 +684,15 @@
       "board": "sale",
       "topic": "공동 보유 상품권 문의 담당자 변경 시 권한과 역할 명확 인계법",
       "run_id": "46258603309"
+    },
+    {
+      "board": "purchase",
+      "topic": "신뢰 기반 설명과 광고 평가 표현 구분하는 상품권 정보 읽기",
+      "run_id": "46294427932"
     }
   ],
-  "last_board": "gc_tip",
-  "last_run_id": "46291142111",
+  "last_board": "purchase",
+  "last_run_id": "46294427932",
   "source_topic_attempts": [
     {
       "source_id": "barcode-privacy",
