@@ -9,7 +9,7 @@
   "trigger_event": "workflow_dispatch",
   "trigger_source": "cloudflare_cron",
   "scheduled_at": "2026-11-29T15:57:54.000Z",
-  "publication": "main 반영 후 Cloudflare 배포 확인 필요",
+  "publication": "공개 게시글과 원본 PNG 확인 완료",
   "review": {
     "approved": true,
     "checks": {
@@ -379,5 +379,7 @@
     "known_subtotal_usd": 0.1360614,
     "estimated_total_usd": 0.1360614,
     "note": "단가 기준일은 price_checked_on. 실제 청구액 아님. 세금·환전 제외. 응답 없는 요청은 비용 확인 불가."
-  }
+  },
+  "public_verified_at": "2026-11-29T16:00:58.508424+00:00",
+  "banner_sha256": "99c9b01d6b5953fb7dffeb7bc30e1a47be239c2826ad7105734f3acc60789775"
 }

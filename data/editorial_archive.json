@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:59:54.276810+00:00",
+  "generatedAt": "2026-11-29T16:00:58.560654+00:00",
   "coverageStart": "2026-10-19",
   "timezone": "Asia/Seoul",
   "records": [
@@ -8203,7 +8203,7 @@
       "board": "free",
       "topic": "계획 단계에서 선택 여지를 남길지 확정할지 부담 비교 질문",
       "url": "https://kv-gift.co.kr/board/free/489",
-      "publicVerifiedAt": null,
+      "publicVerifiedAt": "2026-11-29T16:00:58.508424+00:00",
       "source": "cloudflare_cron",
       "estimatedUsd": 0.1360614,
       "knownSubtotalUsd": 0.1360614
