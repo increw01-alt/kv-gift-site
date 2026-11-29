@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:23:41.819980+00:00",
+  "generatedAt": "2026-11-29T03:24:02.851363+00:00",
   "dateKst": "2026-11-29",
   "dailyTarget": 10,
   "attemptLimit": 15,
   "published": 0,
   "verified": 0,
   "attempts": 8,
-  "held": 7,
+  "held": 8,
   "errors": 0,
-  "knownSubtotalUsd": 0.17867475,
-  "estimatedTotalUsd": null,
+  "knownSubtotalUsd": 0.2105044,
+  "estimatedTotalUsd": 0.2105044,
   "records": [
     {
       "runId": "46159120058",
@@ -105,21 +105,21 @@
     },
     {
       "runId": "46220098955",
-      "status": "generating",
-      "board": null,
+      "status": "held",
+      "board": "free",
       "topic": null,
       "url": null,
       "triggerEvent": "workflow_dispatch",
       "triggerSource": "cloudflare_cron",
       "scheduledAt": "2026-11-29T03:22:54.000Z",
       "publicVerifiedAt": null,
-      "estimatedUsd": null,
-      "knownSubtotalUsd": 0
+      "estimatedUsd": 0.03182965,
+      "knownSubtotalUsd": 0.03182965
     }
   ],
   "topicRetry": {
-    "consecutiveTopicHolds": 0,
-    "retryAfter": null,
-    "cooldownMinutes": 0
+    "consecutiveTopicHolds": 8,
+    "retryAfter": "2026-11-29T14:23:41.641932+09:00",
+    "cooldownMinutes": 120
   }
 }
