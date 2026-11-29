@@ -679,10 +679,15 @@
       "board": "sale",
       "topic": "실물 상품권 여러 장 세기 중단 시 물리적 구역 구분과 재집계 절차",
       "run_id": "46189983325"
+    },
+    {
+      "board": "sale",
+      "topic": "공동 보유 상품권 문의 담당자 변경 시 권한과 역할 명확 인계법",
+      "run_id": "46258603309"
     }
   ],
-  "last_board": "gc_information",
-  "last_run_id": "46248364751",
+  "last_board": "sale",
+  "last_run_id": "46258603309",
   "source_topic_attempts": [
     {
       "source_id": "barcode-privacy",
