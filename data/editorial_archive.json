@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T07:34:04.922097+00:00",
+  "generatedAt": "2026-11-29T09:38:32.602954+00:00",
   "coverageStart": "2026-10-19",
   "timezone": "Asia/Seoul",
   "records": [
@@ -8123,6 +8123,20 @@
       "source": "cloudflare_cron",
       "estimatedUsd": 0.02002875,
       "knownSubtotalUsd": 0.02002875
+    },
+    {
+      "id": "run:46248364751",
+      "runId": "46248364751",
+      "dateKst": "2026-11-29",
+      "dateBasis": "run_day",
+      "status": "generating",
+      "board": null,
+      "topic": null,
+      "url": null,
+      "publicVerifiedAt": null,
+      "source": "cloudflare_cron",
+      "estimatedUsd": null,
+      "knownSubtotalUsd": 0
     },
     {
       "id": "post:purchase:2561",
@@ -30682,6 +30696,17 @@
       "requests": 1,
       "inputTokens": 13063,
       "outputTokens": 479
+    },
+    {
+      "entryId": "run:46248364751",
+      "dateKst": "2026-11-29",
+      "recordedAt": null,
+      "kind": "unrecorded",
+      "estimatedUsd": null,
+      "knownSubtotalUsd": 0,
+      "requests": 0,
+      "inputTokens": null,
+      "outputTokens": null
     },
     {
       "entryId": "post:purchase:2561",
