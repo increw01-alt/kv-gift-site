@@ -1,18 +1,20 @@
 {
   "run_id": "46312287031",
   "date_kst": "2026-11-30",
-  "board": null,
-  "topic": null,
-  "status": "generating",
+  "board": "sale",
+  "topic": "실물 상품권 세기 작업 중단 후 정확한 재개 배치법",
+  "status": "held",
   "url": null,
-  "holdReason": null,
+  "holdReason": "body_duplicate",
   "trigger_event": "workflow_dispatch",
   "trigger_source": "cloudflare_cron",
   "scheduled_at": "2026-11-29T21:27:54.000Z",
-  "publication": "생성 시도 예약, 중단 시 사용량은 실행 Artifact 확인",
+  "publication": "게시하지 않음",
   "review": {
     "approved": false,
-    "issues": []
+    "issues": [
+      "본문 검수 보류: 중단 지점을 기준으로 미확인·확인 중·확인 완료로 나누고 표식을 붙여 재집계하는 절차가 기존의 분리 관리·표식 관리 글과 핵심 질문과 해결 순서가 매우 비슷합니다. / 본문과 기획안 모두 ‘어디까지 셌는지 구역으로 나누고, 표시를 남긴 뒤, 순서대로 다시 세는 방법’으로 동일한 문제를 해결합니다. 표현만 다를 뿐 새 판단 기준이나 다른 실행 절차가 충분히 보이지 않습니다."
+    ]
   },
   "api_usage": {
     "run_id": "46312287031",
@@ -22,15 +24,300 @@
       "daily_limit": 10,
       "daily_attempt_limit": 15,
       "follow_schedule": true,
-      "attempt_started_at": "2026-11-30T06:28:46.269577+09:00"
+      "attempt_started_at": "2026-11-30T06:28:46.269577+09:00",
+      "topic_pool_update": {
+        "board": "sale",
+        "pending": [],
+        "supply": {
+          "version": 2,
+          "remainingAssignments": 0,
+          "selectedAssignments": [],
+          "coverageRecords": 983,
+          "coverageArticles": 159,
+          "stalePendingRemoved": 0,
+          "directionIds": [
+            "sale-347dc67531",
+            "sale-ecddaf57c8",
+            "sale-e24e80a517",
+            "sale-1f7b41f6fa"
+          ]
+        }
+      },
+      "rejected_topic_plans": [
+        {
+          "topic": "상품권 일부 상태 미확인 시 매입 전 분리 관리 방법",
+          "source_id": "",
+          "reader_problem": "상품권 일부만 상태를 확인했으나 전체가 동일하다고 오해해 미확인 상품권과 확인 완료 상품권이 혼합되어 관리가 어렵습니다.",
+          "distinct_angle": "기존 본문들이 상품권 전체 상태 확인이나 매입처 문의에 초점을 맞춘 반면, 이 글은 일부 확인만 된 상품권과 나머지 미확인 상품권을 분리해 관리하는 구체 절차를 안내합니다.",
+          "reader_situation": "판매 담당자가 일부 상품권 상태만 확인한 단계에서 확인 완료 상품권과 보류된 미확인 상품권을 별도로 관리하고, 업무 인계 시 정확한 작업 범위를 문서로 남기려는 경우.",
+          "deliverable": "확인 완료·미확인 상품권 분리 목록 양식, 합계 계산 시 제외 방법 설명서, 업무 인계용 작업 범위 문서 작성 가이드.",
+          "task_id": "",
+          "direction_id": "sale-ecddaf57c8",
+          "outline": [
+            "확인 완료 및 미확인 상품권을 구분해 별도 목록으로 작성하기",
+            "미확인 상품권은 합산 계산 범위에서 명확히 제외하는 관리 원칙 확립하기",
+            "업무 인계 시 분리된 작업 범위와 상태를 명확히 전달하는 문서 준비하기"
+          ]
+        },
+        {
+          "topic": "판매 전 상품권 사용 여부에 따른 체계적 분류와 기록 작성법",
+          "source_id": "",
+          "reader_problem": "다수의 상품권 중 사용 완료된 것과 미사용 상품권을 구분하는 명확한 기준과 효율적 기록법이 부족해 관리가 어려운 문제입니다.",
+          "distinct_angle": "기존 문서가 상태 점검이나 매입절차 안내에 집중하는 것과 달리, 이 글은 일상적 보유 단계에서 사용 여부 기준 정의부터 표 작성법, 관리 절차까지 구체적으로 안내합니다.",
+          "reader_situation": "개인 또는 판매자가 여러 장 상품권의 사용 상태를 명확히 구분하고, 상태별 분류표와 기록 양식을 실제로 설계하고 운영하려는 시점.",
+          "deliverable": "사용 여부 기준 항목 목록, 상태별 분류표 작성 양식, 분류 체계 구축 및 운용 단계별 실행 지침서.",
+          "task_id": "",
+          "direction_id": "sale-1f7b41f6fa",
+          "outline": [
+            "상품권 사용 여부에 따른 세부 구분 항목 명확히 정의하기",
+            "분류표 및 기록지 양식 설계와 작성 실습하기",
+            "단계별 분류 체계 구축과 효율적 관리 운영 절차 마련하기"
+          ]
+        },
+        {
+          "topic": "상품권 매입 후 기대 대비 실제 안내 차이별 원인 점검법",
+          "source_id": "",
+          "reader_problem": "상품권 매입 전 기대했던 안내 내용과 실제 매입 과정에서 받은 안내가 달라 혼란스러울 때, 원인별로 구분해 체계적으로 점검하는 방법이 필요합니다.",
+          "distinct_angle": "기존 글들이 매입 과정 안내 제공에 집중한 것과 달리, 이 글은 기대 대비 실사용 시 차이가 나는 원인 요소를 기록 비교하고 재문의 및 수정 단계까지 구체적으로 풀어냅니다.",
+          "reader_situation": "상품권 매입 전후 안내 내용 차이로 발생하는 혼선을 줄이고, 원인별 점검을 통해 매입처와 명확한 소통과 기록 수정을 원하는 판매자.",
+          "deliverable": "매입 전후 안내 비교 기록표, 차이 원인 분류 체크리스트, 점검 결과에 따른 재문의 및 수정 이력 관리 가이드.",
+          "task_id": "",
+          "direction_id": "sale-347dc67531",
+          "outline": [
+            "매입 전 기대했던 안내 내용을 항목별로 꼼꼼히 기록하기",
+            "매입처에서 받은 실제 안내와 비교해 차이 원인 구분 점검하기",
+            "점검 결과를 토대로 수정 사항과 문의할 내용을 명확히 정리하기"
+          ]
+        }
+      ],
+      "topic_plan": {
+        "topic": "실물 상품권 세기 작업 중단 후 정확한 재개 배치법",
+        "source_id": "",
+        "reader_problem": "여러 장 실물 상품권 세기 도중 작업이 중단돼 이미 확인한 부분과 미확인 구역이 혼동되어 중복 집계와 누락 위험이 큽니다.",
+        "distinct_angle": "기존 안내들은 세기 전 점검이나 상태 확인 중심이나, 이 글은 중단된 상태에서 물리적 구역 구분과 중단 표시를 활용한 안전한 재개 절차를 구체적으로 설명합니다.",
+        "reader_situation": "상품권 세기 작업을 멈췄다가 다시 시작하는 판매자나 담당자가 물리적으로 영역을 분리해 정확하고 신속한 재집계를 하려는 상황.",
+        "deliverable": "중단 위치 기준 미확인·확인 중·확인 완료 구역 배치도, 중단 위치 명확한 표시법, 이중 집계·누락 방지용 점검 체크리스트와 재집계 매뉴얼.",
+        "task_id": "",
+        "direction_id": "sale-e24e80a517",
+        "outline": [
+          "중단 위치 주위 물리적 구역을 미확인, 확인 중, 확인 완료 구역으로 구분 배치하기",
+          "중단 위치에 명확한 태그나 표식 부착법 숙지하기",
+          "각 구역별 집계 상황 점검과 이중 집계 및 누락 방지 절차 실천하기"
+        ],
+        "novelty_reason": "실물 상품권을 세는 작업이 중단된 뒤 다시 시작할 때, 이미 센 구역과 아직 안 센 구역을 물리적으로 나누고 중단 지점을 표시해 재집계하는 절차는 기존 판매 글들이 다루는 상태 확인·문의·기록 구분과는 다릅니다. 가장 가까운 기존 글들은 정리나 구분의 일반 원칙을 말할 뿐, 중단된 집계 작업을 어떤 구역으로 나누고 어디를 기준으로 다시 시작할지에 대한 실행 단계를 직접 주지 않습니다.",
+        "screen_rejections": [
+          "영점은 일부만 상태를 확인한 상품권과 미확인 상품권을 분리 관리하는 내용으로, 이미 확인된 것과 미확인 것을 나눠 기록한다는 점에서 기존의 상태 구분·분리 보관 안내와 너무 가깝습니다. 특히 상태별 분리표와 제외 원칙은 이미 비슷한 확인·정리 글로 충분히 처리됩니다.",
+          "이점은 사용 완료와 미사용 상품권을 기준으로 분류표를 만드는 글로, 기존의 사용 여부 확인·기록 관리 안내와 핵심 질문이 같습니다. 분류 기준만 달라졌을 뿐, 독자가 새로 판단해야 할 절차가 크게 늘지 않습니다.",
+          "삼점은 매입 후 기대와 실제 안내 차이를 원인별로 점검하는 글로, 이미 공개된 매입 상담 차이 점검 글과 같은 질문과 해결 순서를 반복합니다. 기록 비교, 원인 분류, 재문의는 기존 답으로 충분히 해결됩니다."
+        ],
+        "writing_brief": {
+          "compared_paths": [
+            "/board/sense/28",
+            "/board/gc_tip/47"
+          ],
+          "gap": "기존 글은 자주 쓰는 물건이나 보관 표식을 정리하는 수준에 머물러 있어, 작업이 중간에 끊긴 뒤 어느 부분까지 셌는지 되돌아보고 재집계 순서를 다시 잡는 문제를 직접 풀지 못합니다. 이번 글은 끊긴 시점의 앞뒤를 구역으로 나누고, 재시작 전에 무엇을 다시 세고 무엇은 넘길지 판단하게 해 줘야 합니다.",
+          "example": "상품권을 여러 묶음으로 세다가 다른 연락을 받고 잠시 멈춘 뒤 다시 시작해야 하는 상황을 가정해 보세요. 이때는 처음부터 다시 세지 말고, 마지막으로 확인한 지점 앞뒤를 따로 표시한 뒤 아직 손대지 않은 묶음만 다시 확인하도록 안내해야 합니다.",
+          "result": "독자는 멈춘 뒤 다시 시작할 때 어떤 묶음이 미확인인지 즉시 가려내고, 중복 집계나 누락 없이 재집계를 끝낼 수 있습니다.",
+          "section_actions": [
+            "중단 지점을 기준으로 미확인, 확인 중, 확인 완료 묶음을 나눠 배치하는 방법을 설명한다.",
+            "중단 표시를 붙여 다시 세기 시작할 위치와 제외할 위치를 한눈에 구별하게 한다.",
+            "구역별 점검 순서를 정해 중복 집계와 누락을 막는 재집계 흐름을 마무리한다."
+          ]
+        }
+      },
+      "board": "sale",
+      "topic": "실물 상품권 세기 작업 중단 후 정확한 재개 배치법",
+      "source_reference": {
+        "kind": "anonymized_question_signals",
+        "checked_at": "2026-11-29T15:33:35Z",
+        "source_modified_at": "2026-10-23T03:18:53.766Z",
+        "source_sha256": "e381e21d233e3b572a165443ba4227fcdb4a7f1c2a5c518e3b261496b297fc71"
+      }
     },
-    "status": "in_progress",
-    "records": [],
+    "status": "completed",
+    "records": [
+      {
+        "kind": "topic",
+        "model": "gpt-4.1-mini",
+        "usage": {
+          "input_tokens": 16184,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 1168,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 17352
+        },
+        "estimated_usd": 0.0083424,
+        "rates_usd_per_million_tokens": {
+          "input": 0.4,
+          "cached": 0.1,
+          "output": 1.6
+        },
+        "price_checked_on": "2026-10-20",
+        "price_source": "https://developers.openai.com/api/docs/pricing",
+        "recorded_at_utc": "2026-11-29T21:29:08.641816+00:00"
+      },
+      {
+        "kind": "review",
+        "model": "gpt-5.4-mini",
+        "usage": {
+          "input_tokens": 30478,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 1138,
+          "output_tokens_details": {
+            "reasoning_tokens": 434
+          },
+          "total_tokens": 31616
+        },
+        "estimated_usd": 0.0279795,
+        "rates_usd_per_million_tokens": {
+          "input": 0.75,
+          "cached": 0.075,
+          "output": 4.5
+        },
+        "price_checked_on": "2026-10-21",
+        "price_source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "recorded_at_utc": "2026-11-29T21:29:14.801635+00:00"
+      },
+      {
+        "kind": "text",
+        "model": "gpt-4.1-mini",
+        "usage": {
+          "input_tokens": 3579,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 527,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 4106
+        },
+        "estimated_usd": 0.0022748,
+        "rates_usd_per_million_tokens": {
+          "input": 0.4,
+          "cached": 0.1,
+          "output": 1.6
+        },
+        "price_checked_on": "2026-10-20",
+        "price_source": "https://developers.openai.com/api/docs/pricing",
+        "recorded_at_utc": "2026-11-29T21:29:20.602455+00:00"
+      },
+      {
+        "kind": "editing",
+        "model": "gpt-4.1-mini",
+        "usage": {
+          "input_tokens": 5854,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 654,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 6508
+        },
+        "estimated_usd": 0.003388,
+        "rates_usd_per_million_tokens": {
+          "input": 0.4,
+          "cached": 0.1,
+          "output": 1.6
+        },
+        "price_checked_on": "2026-10-20",
+        "price_source": "https://developers.openai.com/api/docs/pricing",
+        "recorded_at_utc": "2026-11-29T21:29:28.816982+00:00"
+      },
+      {
+        "kind": "review",
+        "model": "gpt-5.4-mini",
+        "usage": {
+          "input_tokens": 18344,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 507,
+          "output_tokens_details": {
+            "reasoning_tokens": 201
+          },
+          "total_tokens": 18851
+        },
+        "estimated_usd": 0.0160395,
+        "rates_usd_per_million_tokens": {
+          "input": 0.75,
+          "cached": 0.075,
+          "output": 4.5
+        },
+        "price_checked_on": "2026-10-21",
+        "price_source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "recorded_at_utc": "2026-11-29T21:29:34.566083+00:00"
+      }
+    ],
     "request_tracking_version": 1,
-    "requests": [],
-    "accounting_status": "in_progress",
-    "known_subtotal_usd": 0,
-    "estimated_total_usd": null,
+    "requests": [
+      {
+        "kind": "topic",
+        "model": "gpt-4.1-mini",
+        "started_at_utc": "2026-11-29T21:28:49.097094+00:00",
+        "usage_record_index": 0
+      },
+      {
+        "kind": "review",
+        "model": "gpt-5.4-mini",
+        "started_at_utc": "2026-11-29T21:29:09.496290+00:00",
+        "usage_record_index": 1
+      },
+      {
+        "kind": "text",
+        "model": "gpt-4.1-mini",
+        "started_at_utc": "2026-11-29T21:29:14.805214+00:00",
+        "usage_record_index": 2
+      },
+      {
+        "kind": "editing",
+        "model": "gpt-4.1-mini",
+        "started_at_utc": "2026-11-29T21:29:21.839609+00:00",
+        "usage_record_index": 3
+      },
+      {
+        "kind": "review",
+        "model": "gpt-5.4-mini",
+        "started_at_utc": "2026-11-29T21:29:30.777122+00:00",
+        "usage_record_index": 4
+      }
+    ],
+    "accounting_status": "complete",
+    "known_subtotal_usd": 0.0580242,
+    "estimated_total_usd": 0.0580242,
     "note": "단가 기준일은 price_checked_on. 실제 청구액 아님. 세금·환전 제외. 응답 없는 요청은 비용 확인 불가."
   }
 }

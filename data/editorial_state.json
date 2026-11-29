@@ -689,10 +689,15 @@
       "board": "purchase",
       "topic": "신뢰 기반 설명과 광고 평가 표현 구분하는 상품권 정보 읽기",
       "run_id": "46294427932"
+    },
+    {
+      "board": "sale",
+      "topic": "실물 상품권 세기 작업 중단 후 정확한 재개 배치법",
+      "run_id": "46312287031"
     }
   ],
-  "last_board": "gc_information",
-  "last_run_id": "46300580157",
+  "last_board": "sale",
+  "last_run_id": "46312287031",
   "source_topic_attempts": [
     {
       "source_id": "barcode-privacy",
