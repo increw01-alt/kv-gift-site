@@ -1,18 +1,20 @@
 {
   "run_id": "46238507178",
   "date_kst": "2026-11-29",
-  "board": null,
+  "board": "purchase",
   "topic": null,
-  "status": "generating",
+  "status": "held",
   "url": null,
-  "holdReason": null,
+  "holdReason": "topic_duplicate",
   "trigger_event": "workflow_dispatch",
   "trigger_source": "cloudflare_cron",
   "scheduled_at": "2026-11-29T07:32:54.000Z",
-  "publication": "생성 시도 예약, 중단 시 사용량은 실행 Artifact 확인",
+  "publication": "게시하지 않음",
   "review": {
     "approved": false,
-    "issues": []
+    "issues": [
+      "주제 사전 검수 보류: 후보는 상품권 설명에서 같은 용어가 서로 다른 적용 대상을 가리킬 때 비교 기준을 세우는 주제인데, 공개 글 /board/gc_information/16이 이미 주문 전체와 개별 품목처럼 적용 범위를 나누는 법을 해결했고 /board/purchase/2563도 비슷한 명칭의 실제 사용처를 공식 정보로 구분하는 절차를 다뤘습니다. 이번 후보는 같은 용어를 어떤 범위에 적용하는지 분리하자는 핵심 질문과 실제 판단 단계가 기존 답으로 처리 가능해 새로 추가되는 구체적 해결 내용이 확인되지 않습니다. / 0번은 /board/gc_information/16의 '주문 전체인지 개별 품목인지 적용 단위를 어떻게 구분하나'라는 질문과 해결 절차를 반복합니다. 동일 용어를 서로 다른 적용 대상에 나눠 읽는 기준표와 비교 조건 선별은 이미 공개 글이 해결한 범위라 새 판단 기준이 없습니다."
+    ]
   },
   "api_usage": {
     "run_id": "46238507178",
@@ -22,15 +24,122 @@
       "daily_limit": 10,
       "daily_attempt_limit": 15,
       "follow_schedule": true,
-      "attempt_started_at": "2026-11-29T16:33:39.807685+09:00"
+      "attempt_started_at": "2026-11-29T16:33:39.807685+09:00",
+      "topic_pool_update": {
+        "board": "purchase",
+        "pending": [],
+        "supply": {
+          "version": 2,
+          "remainingAssignments": 0,
+          "selectedAssignments": [],
+          "coverageRecords": 963,
+          "coverageArticles": 158,
+          "stalePendingRemoved": 0,
+          "directionIds": [
+            "purchase-efaa383692",
+            "purchase-3b03fbce3d",
+            "purchase-6bf9948129",
+            "purchase-5aaa6701f9"
+          ]
+        }
+      },
+      "rejected_topic_plans": [
+        {
+          "topic": "상품권 설명 내 동일 용어의 적용 대상 구분법",
+          "source_id": "",
+          "reader_problem": "여러 후보 상품권 설명에서 동일 용어가 각기 다른 적용 대상(전국 브랜드 전체 vs 특정 지점 등)을 가리켜 객관적 비교가 어려운 문제",
+          "distinct_angle": "설명 내 주요 용어별 적용 대상 범위를 체계적으로 분리하는 구체적인 기준과 실전 적용이 가능한 비교 조건 선별법을 제시, 기존 단순 안내와 차별화됨",
+          "reader_situation": "비슷한 용어가 다르게 쓰여 후보 상품권 조건을 혼동하는 구매자",
+          "deliverable": "용어별 적용 대상 구분 기준표, 조건별 비교 대상 분리 점검 절차, 비교 가능한 항목 목록 작성법 안내",
+          "task_id": "",
+          "direction_id": "purchase-3b03fbce3d",
+          "outline": [
+            "상품권 설명에서 핵심 용어와 각 용어의 적용 대상 체계적으로 분리하기",
+            "동일 용어지만 서로 다른 적용 대상을 구분하는 세부 기준 마련하기",
+            "분리한 기준에 따른 비교 가능 조건 선정 및 목록 정리 방법 안내"
+          ]
+        }
+      ]
     },
-    "status": "in_progress",
-    "records": [],
+    "status": "completed",
+    "records": [
+      {
+        "kind": "topic",
+        "model": "gpt-4.1-mini",
+        "usage": {
+          "input_tokens": 16054,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 1034,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 17088
+        },
+        "estimated_usd": 0.008076,
+        "rates_usd_per_million_tokens": {
+          "input": 0.4,
+          "cached": 0.1,
+          "output": 1.6
+        },
+        "price_checked_on": "2026-10-20",
+        "price_source": "https://developers.openai.com/api/docs/pricing",
+        "recorded_at_utc": "2026-11-29T07:33:57.729669+00:00"
+      },
+      {
+        "kind": "review",
+        "model": "gpt-5.4-mini",
+        "usage": {
+          "input_tokens": 13063,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 479,
+          "output_tokens_details": {
+            "reasoning_tokens": 226
+          },
+          "total_tokens": 13542
+        },
+        "estimated_usd": 0.01195275,
+        "rates_usd_per_million_tokens": {
+          "input": 0.75,
+          "cached": 0.075,
+          "output": 4.5
+        },
+        "price_checked_on": "2026-10-21",
+        "price_source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "recorded_at_utc": "2026-11-29T07:34:04.523123+00:00"
+      }
+    ],
     "request_tracking_version": 1,
-    "requests": [],
-    "accounting_status": "in_progress",
-    "known_subtotal_usd": 0,
-    "estimated_total_usd": null,
+    "requests": [
+      {
+        "kind": "topic",
+        "model": "gpt-4.1-mini",
+        "started_at_utc": "2026-11-29T07:33:42.904242+00:00",
+        "usage_record_index": 0
+      },
+      {
+        "kind": "review",
+        "model": "gpt-5.4-mini",
+        "started_at_utc": "2026-11-29T07:33:58.178986+00:00",
+        "usage_record_index": 1
+      }
+    ],
+    "accounting_status": "complete",
+    "known_subtotal_usd": 0.02002875,
+    "estimated_total_usd": 0.02002875,
     "note": "단가 기준일은 price_checked_on. 실제 청구액 아님. 세금·환전 제외. 응답 없는 요청은 비용 확인 불가."
   }
 }
