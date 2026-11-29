@@ -1,18 +1,20 @@
 {
   "run_id": "46323915128",
   "date_kst": "2026-11-30",
-  "board": null,
+  "board": "general_notice",
   "topic": null,
-  "status": "generating",
+  "status": "held",
   "url": null,
-  "holdReason": null,
+  "holdReason": "topic_duplicate",
   "trigger_event": "workflow_dispatch",
   "trigger_source": "cloudflare_cron",
   "scheduled_at": "2026-11-29T23:32:54.000Z",
-  "publication": "생성 시도 예약, 중단 시 사용량은 실행 Artifact 확인",
+  "publication": "게시하지 않음",
   "review": {
     "approved": false,
-    "issues": []
+    "issues": [
+      "주제 사전 검수 보류: 세 후보 모두 기존 공개 글과 질문·독자 상황·해결 절차가 겹칩니다. 공용 기기 파일 삭제는 /board/general_notice/54가 이미 로그아웃과 다운로드 파일 점검을 다뤘고, 링크 설명은 /board/general_notice/72가 목적·대상·후속 행동을 포함한 설명 작성법을 이미 안내했으며, 자동 입력 점검은 /board/general_notice/71이 자동 완성값과 직접 입력값을 구분해 제출 전 점검하는 방법을 이미 다뤘습니다. 기존 답만으로 해결 가능한 수준이라 새 판단 기준이 확인되지 않아 보류합니다. / 0번은 /board/general_notice/54의 '공용 기기에서 상품권 확인 후 로그아웃하고 다운로드 파일을 점검하는 방법'과 해결 질문과 절차가 같습니다. 저장 위치 확인, 삭제, 재확인이라는 핵심 실행 단계가 이미 공개 글에 있어 새 해결 내용이 없습니다. / 1번은 /board/general_notice/72의 '정보 공유 시 의미 있는 링크 설명 작성법'과 같은 질문을 반복합니다. 목적·대상·다음 행동을 한 문장으로 넣는 방식이 이미 다뤄져 있어 실질적으로 새 판단 기준이 없습니다. / 2번은 /board/general_notice/71의 '자동 완성 데이터와 직접 입력 내용 구분점검법'과 동일한 문제를 다룹니다. 자동 입력값과 새 입력값을 나눠 제출 전 확인하는 절차가 이미 해결돼 중복입니다."
+    ]
   },
   "api_usage": {
     "run_id": "46323915128",
@@ -22,15 +24,152 @@
       "daily_limit": 10,
       "daily_attempt_limit": 15,
       "follow_schedule": true,
-      "attempt_started_at": "2026-11-30T08:33:34.998651+09:00"
+      "attempt_started_at": "2026-11-30T08:33:34.998651+09:00",
+      "topic_pool_update": {
+        "board": "general_notice",
+        "pending": [],
+        "supply": {
+          "version": 2,
+          "remainingAssignments": 0,
+          "selectedAssignments": [],
+          "coverageRecords": 987,
+          "coverageArticles": 159,
+          "stalePendingRemoved": 0,
+          "directionIds": [
+            "general_notice-50bee5625a",
+            "general_notice-98b2d68a1d",
+            "general_notice-e6a6456980",
+            "general_notice-dd6c1436b7"
+          ]
+        }
+      },
+      "rejected_topic_plans": [
+        {
+          "topic": "공용 기기 사용 후 상품권 관련 파일 완전 삭제법 익히기",
+          "source_id": "",
+          "reader_problem": "공용 컴퓨터나 스마트기기에서 상품권 관련 파일을 다운로드한 후 삭제 여부를 꼼꼼히 확인하지 않아 개인정보와 상품권 정보 노출 위험이 계속되는 문제",
+          "distinct_angle": "기존 안내는 삭제 필요성을 강조하나, 이 후보는 삭제 위치 확인, 단계별 삭제 방법, 삭제 여부 재확인을 통한 완전 삭제 실천에 초점을 맞춘다",
+          "reader_situation": "공공장소 및 사무실 등 공용 기기 사용 후 상품권 관련 파일을 반드시 완전히 삭제하고, 삭제 여부를 확인하며 개인정보 노출을 방지하고자 하는 이용자와 안내 담당자",
+          "deliverable": "파일 저장 위치 파악과 삭제 수행 절차, 삭제 후 재확인 체크리스트, 개인정보 보호 습관화 실행 가이드라인",
+          "task_id": "",
+          "direction_id": "general_notice-e6a6456980",
+          "outline": [
+            "공용 기기에서 상품권 파일 다운로드 및 저장 위치 정확히 찾기",
+            "단계별 안전 삭제 방법과 휴지통 비우기 실행하기",
+            "삭제 후 파일 존재 여부 재확인과 개인정보 보호 습관 만들기"
+          ]
+        },
+        {
+          "topic": "이미지 없이도 알기 쉬운 의미 있는 링크 설명 작성법",
+          "source_id": "",
+          "reader_problem": "이미지 첨부 없이 링크만 제공할 때 어떤 정보인지 알기 어려워 효과적인 공유와 안내가 어렵다는 문제",
+          "distinct_angle": "기존 안내문은 단순히 의미 있는 설명 작성을 권고하나, 이 글은 목적과 사용 대상을 포함, 문장 구성법과 구체적 예시로 실전 연습까지 할 수 있게 한다",
+          "reader_situation": "게시판이나 메신저에서 링크 공유 시 받는 사람이 내용을 즉시 파악할 수 있도록 한 문장으로 명확하고 효과적으로 링크 설명을 작성하려는 이용자",
+          "deliverable": "의미 있는 링크 설명 문장 작성법, 목적 및 대상 포함 요령, 다양한 예시와 실전 연습 전략 매뉴얼",
+          "task_id": "",
+          "direction_id": "general_notice-98b2d68a1d",
+          "outline": [
+            "단순 링크와 의미 있는 설명의 차이 이해하기",
+            "목적과 대상을 포함한 명확한 링크 설명 작성 요령 배우기",
+            "실제 예시로 링크 설명 문장 다듬기와 실습해 보기"
+          ]
+        },
+        {
+          "topic": "브라우저 자동 입력 데이터와 직접 입력 데이터 구분 및 점검 습관 만들기",
+          "source_id": "",
+          "reader_problem": "자동 완성 기능으로 채워진 이전 입력 값을 직접 입력 내용과 구별하지 못해 잘못된 정보 제출 사고가 빈번하다",
+          "distinct_angle": "기존 글은 자동 입력 설명 중심인 반면 이 기획은 자동 입력 데이터와 직접 입력 데이터를 명확히 분리하는 법, 점검표 작성법, 오류 예방 절차를 실습 중심으로 상세 안내한다",
+          "reader_situation": "웹 양식에서 자동 완성으로 채워진 데이터와 직접 타이핑한 내용을 각각 식별해 제출 전 꼼꼼히 비교 점검하여 실수를 방지하고자 하는 이용자",
+          "deliverable": "자동 완성과 직접 입력 데이터 분별 점검법, 전 필드 점검용 체크리스트 작성법, 오류 예방 위한 점검 절차 습관화 매뉴얼",
+          "task_id": "",
+          "direction_id": "general_notice-dd6c1436b7",
+          "outline": [
+            "브라우저 자동 완성 기능과 이전 입력값 특징 이해하기",
+            "자동 입력 데이터와 직접 입력 데이터 구분 점검 실무 익히기",
+            "제출 전 전체 입력값 점검표 작성 및 활용 습관 형성하기"
+          ]
+        }
+      ]
     },
-    "status": "in_progress",
-    "records": [],
+    "status": "completed",
+    "records": [
+      {
+        "kind": "topic",
+        "model": "gpt-4.1-mini",
+        "usage": {
+          "input_tokens": 16189,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 1087,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 17276
+        },
+        "estimated_usd": 0.0082148,
+        "rates_usd_per_million_tokens": {
+          "input": 0.4,
+          "cached": 0.1,
+          "output": 1.6
+        },
+        "price_checked_on": "2026-10-20",
+        "price_source": "https://developers.openai.com/api/docs/pricing",
+        "recorded_at_utc": "2026-11-29T23:33:57.046108+00:00"
+      },
+      {
+        "kind": "review",
+        "model": "gpt-5.4-mini",
+        "usage": {
+          "input_tokens": 24773,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 456,
+          "output_tokens_details": {
+            "reasoning_tokens": 90
+          },
+          "total_tokens": 25229
+        },
+        "estimated_usd": 0.02063175,
+        "rates_usd_per_million_tokens": {
+          "input": 0.75,
+          "cached": 0.075,
+          "output": 4.5
+        },
+        "price_checked_on": "2026-10-21",
+        "price_source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "recorded_at_utc": "2026-11-29T23:34:00.809115+00:00"
+      }
+    ],
     "request_tracking_version": 1,
-    "requests": [],
-    "accounting_status": "in_progress",
-    "known_subtotal_usd": 0,
-    "estimated_total_usd": null,
+    "requests": [
+      {
+        "kind": "topic",
+        "model": "gpt-4.1-mini",
+        "started_at_utc": "2026-11-29T23:33:37.465135+00:00",
+        "usage_record_index": 0
+      },
+      {
+        "kind": "review",
+        "model": "gpt-5.4-mini",
+        "started_at_utc": "2026-11-29T23:33:57.495351+00:00",
+        "usage_record_index": 1
+      }
+    ],
+    "accounting_status": "complete",
+    "known_subtotal_usd": 0.02884655,
+    "estimated_total_usd": 0.02884655,
     "note": "단가 기준일은 price_checked_on. 실제 청구액 아님. 세금·환전 제외. 응답 없는 요청은 비용 확인 불가."
   }
 }
