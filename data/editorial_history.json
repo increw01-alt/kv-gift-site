@@ -1903,5 +1903,18 @@
     "publication_mode": "automatic",
     "run_id": "46113715336",
     "usage_file": "data/editorial_runs/2026-11-28/46113715336.json"
+  },
+  {
+    "board": "free",
+    "id": 489,
+    "topic": "계획 단계에서 선택 여지를 남길지 확정할지 부담 비교 질문",
+    "drafted_at": "2026-11-30",
+    "automation": true,
+    "search_intent": "선물 준비에서 지금 확정할 항목과 나중에 열어 둘 항목을 나눠 부담을 줄이는 기준을 알고 싶은 질문",
+    "image_scene": "책상 위에 선물 준비 계획표와 질문 카드 세 장이 놓여 있고, 한 사람이 ‘지금 확정’ ‘상황 보고 결정’ ‘보류’라고 적힌 칸에 항목을 나눠 적으며 우선순위를 정리하는 구도",
+    "image_alt": "책상 위 계획표에 선물 준비 항목을 지금 확정할 것과 보류할 것으로 나눠 적는 장면입니다.",
+    "publication_mode": "automatic",
+    "run_id": "46281317689",
+    "usage_file": "data/editorial_runs/2026-11-30/46281317689.json"
   }
 ]

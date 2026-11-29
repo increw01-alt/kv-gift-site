@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:58:39.821284+00:00",
+  "generatedAt": "2026-11-29T15:59:54.228117+00:00",
   "dateKst": "2026-11-30",
   "dailyTarget": 10,
   "attemptLimit": 15,
-  "published": 0,
+  "published": 1,
   "verified": 0,
   "attempts": 3,
   "held": 1,
   "errors": 1,
-  "knownSubtotalUsd": 0.0566102,
-  "estimatedTotalUsd": null,
+  "knownSubtotalUsd": 0.1926716,
+  "estimatedTotalUsd": 0.1926716,
   "records": [
     {
       "runId": "46277613982",
@@ -40,16 +40,16 @@
     },
     {
       "runId": "46281317689",
-      "status": "generating",
-      "board": null,
-      "topic": null,
-      "url": null,
+      "status": "published",
+      "board": "free",
+      "topic": "계획 단계에서 선택 여지를 남길지 확정할지 부담 비교 질문",
+      "url": "https://kv-gift.co.kr/board/free/489",
       "triggerEvent": "workflow_dispatch",
       "triggerSource": "cloudflare_cron",
       "scheduledAt": "2026-11-29T15:57:54.000Z",
       "publicVerifiedAt": null,
-      "estimatedUsd": null,
-      "knownSubtotalUsd": 0
+      "estimatedUsd": 0.1360614,
+      "knownSubtotalUsd": 0.1360614
     }
   ],
   "topicRetry": {
