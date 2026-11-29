@@ -681,8 +681,8 @@
       "run_id": "46189983325"
     }
   ],
-  "last_board": "purchase",
-  "last_run_id": "46238507178",
+  "last_board": "gc_information",
+  "last_run_id": "46248364751",
   "source_topic_attempts": [
     {
       "source_id": "barcode-privacy",
@@ -1466,6 +1466,14 @@
       "topic": "할인받은 상품권 결제 취소 시 혜택과 주문 내역 분리 확인법",
       "date_kst": "2026-11-29",
       "run_id": "46179096153",
+      "status": "held"
+    },
+    {
+      "source_id": "card-performance",
+      "board": "gc_information",
+      "topic": "상품권 결제 관련 카드 실적과 이벤트 실적 오해 없이 구별하는 방법",
+      "date_kst": "2026-11-29",
+      "run_id": "46248364751",
       "status": "held"
     }
   ]
