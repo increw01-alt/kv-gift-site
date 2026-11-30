@@ -1,18 +1,20 @@
 {
   "run_id": "46336030888",
   "date_kst": "2026-11-30",
-  "board": null,
+  "board": "sense",
   "topic": null,
-  "status": "generating",
+  "status": "held",
   "url": null,
-  "holdReason": null,
+  "holdReason": "topic_duplicate",
   "trigger_event": "workflow_dispatch",
   "trigger_source": "cloudflare_cron",
   "scheduled_at": "2026-11-30T01:37:54.000Z",
-  "publication": "생성 시도 예약, 중단 시 사용량은 실행 Artifact 확인",
+  "publication": "게시하지 않음",
   "review": {
     "approved": false,
-    "issues": []
+    "issues": [
+      "주제 사전 검수 보류: 두 후보 모두 기존 공개 글이 이미 해결한 질문과 실행 절차를 거의 그대로 반복합니다. 0번은 공유 물건의 위치를 나누고 사용 중 표시를 붙인 뒤 원위치 점검을 하는 흐름이 /board/sense/29와 /board/sense/28과 겹치며, 새로 추가되는 판단 기준이나 다른 해결 단계가 확인되지 않습니다. 1번은 역할과 완료 조건을 나누어 적는 방식이 /board/sense/19와 /board/free/478의 질문 구조와 같고, 참여 유형별 세분화라는 주장만 있을 뿐 기존 답으로 처리되지 않는 구체적 새 결과가 보이지 않습니다. / 0번은 /board/sense/29의 '여러 사람이 함께 쓰는 물건의 위치 표시와 사용 중 표시 관리법'과 해결 질문이 같습니다. 정상 위치와 임시 위치를 구분하고 사용 중 표시를 붙이며 사용 후 점검하는 핵심 절차가 이미 공개 글에 있어 중복입니다. / 1번은 /board/sense/19의 '메시지에 할 일이 여럿이면 담당자와 완료 조건을 어떻게 묶어 쓸까요?' 및 /board/free/478의 역할 분담·참여 의사 조율 질문과 겹칩니다. 역할과 완료 기준을 구분해 요청표로 정리하는 답을 그대로 확장한 수준이라 새 해결 내용이 없습니다."
+    ]
   },
   "api_usage": {
     "run_id": "46336030888",
@@ -22,15 +24,137 @@
       "daily_limit": 10,
       "daily_attempt_limit": 15,
       "follow_schedule": true,
-      "attempt_started_at": "2026-11-30T10:38:42.696054+09:00"
+      "attempt_started_at": "2026-11-30T10:38:42.696054+09:00",
+      "topic_pool_update": {
+        "board": "sense",
+        "pending": [],
+        "supply": {
+          "version": 2,
+          "remainingAssignments": 0,
+          "selectedAssignments": [],
+          "coverageRecords": 990,
+          "coverageArticles": 159,
+          "stalePendingRemoved": 0,
+          "directionIds": [
+            "sense-07089a422e",
+            "sense-56c6566f35",
+            "sense-d926083876",
+            "sense-f4c99bf696"
+          ]
+        }
+      },
+      "rejected_topic_plans": [
+        {
+          "topic": "공동으로 쓴 물건 위치와 사용 상태를 분리해 관리하는 체계적 방법",
+          "source_id": "",
+          "reader_problem": "많은 사람이 함께 사용하는 물건의 정상 위치와 임시 위치뿐 아니라 사용 중이라는 상태 표시가 명확하지 않아 분실과 혼란이 자주 발생합니다.",
+          "distinct_angle": "기존 공개 글은 위치와 상태 구분을 함께 다루거나 단순 규칙 제시에 그쳤지만, 이번 글은 물건을 정상·임시 위치로 분리하고 사용 중 표시를 별도로 명확히 하며, 사용 후 점검과 생활화 방안까지 구체적으로 설명하는 체계적 관리법을 제시합니다.",
+          "reader_situation": "사무실, 공동주택, 학습 공간 등에서 여러 사람이 공유하는 물건의 위치와 사용 상태를 명확히 분리하여 분실 예방과 사용 편의를 도모하려는 관리자와 사용자.",
+          "deliverable": "정상 위치와 임시 위치를 구분하는 규칙, 사용 중 표시 수단과 부착법, 사용 후 원위치 점검과 표시 제거 절차를 포함한 관리 매뉴얼과 실생활 적용 팁.",
+          "task_id": "",
+          "direction_id": "sense-56c6566f35",
+          "outline": [
+            "정상 위치와 임시 위치의 구분 기준과 구체적 규칙 만들기",
+            "사용 중임을 쉽게 인지할 수 있는 표시 수단 선정 및 부착 방법 익히기",
+            "사용 후 원위치 배치, 표시 제거 및 점검 절차 설계와 실생활 정착 방법 안내"
+          ]
+        },
+        {
+          "topic": "모임에서 다양한 참여 방식에 따른 역할과 책임 명확히 분배하기",
+          "source_id": "",
+          "reader_problem": "모임에서 여러 참여 유형별 역할과 책임 범위가 불명확해 업무 중복과 누락, 진행 관리 어려움이 발생하고 있습니다.",
+          "distinct_angle": "기존 안내는 역할 분배를 단순 나열하거나 일반 원칙 중심이었지만, 이번 글은 참여 유형별 역할 유형 세분화, 수행 조건과 완료 기준 분리, 구체적 역할 분배 요청표 양식과 작성 예시, 실제 모임에 바로 적용 가능한 관리 매뉴얼을 제공합니다.",
+          "reader_situation": "프로젝트나 모임 운영자 및 참여자로서 다중 참여 방식 속에서 역할과 책임을 체계적이고 명확하게 분배하고자 하는 사람들.",
+          "deliverable": "참여 유형별 역할 분류표, 역할별 책임과 완료 조건 체크리스트, 구체적 분배 요청표 양식과 작성 예시가 포함된 역할 분배 및 관리 매뉴얼.",
+          "task_id": "",
+          "direction_id": "sense-f4c99bf696",
+          "outline": [
+            "모임 참여 방식별 역할 유형과 책임 범위를 구체적으로 분류하기",
+            "역할의 수행 조건과 완료 기준을 명확히 분리하여 문서화하기",
+            "작성한 자료를 활용해 역할 분배 요청표 작성과 실제 적용 실습하기"
+          ]
+        }
+      ]
     },
-    "status": "in_progress",
-    "records": [],
+    "status": "completed",
+    "records": [
+      {
+        "kind": "topic",
+        "model": "gpt-4.1-mini",
+        "usage": {
+          "input_tokens": 16043,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 1240,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 17283
+        },
+        "estimated_usd": 0.0084012,
+        "rates_usd_per_million_tokens": {
+          "input": 0.4,
+          "cached": 0.1,
+          "output": 1.6
+        },
+        "price_checked_on": "2026-10-20",
+        "price_source": "https://developers.openai.com/api/docs/pricing",
+        "recorded_at_utc": "2026-11-30T01:39:00.322794+00:00"
+      },
+      {
+        "kind": "review",
+        "model": "gpt-5.4-mini",
+        "usage": {
+          "input_tokens": 20841,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 477,
+          "output_tokens_details": {
+            "reasoning_tokens": 133
+          },
+          "total_tokens": 21318
+        },
+        "estimated_usd": 0.01777725,
+        "rates_usd_per_million_tokens": {
+          "input": 0.75,
+          "cached": 0.075,
+          "output": 4.5
+        },
+        "price_checked_on": "2026-10-21",
+        "price_source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "recorded_at_utc": "2026-11-30T01:39:04.992135+00:00"
+      }
+    ],
     "request_tracking_version": 1,
-    "requests": [],
-    "accounting_status": "in_progress",
-    "known_subtotal_usd": 0,
-    "estimated_total_usd": null,
+    "requests": [
+      {
+        "kind": "topic",
+        "model": "gpt-4.1-mini",
+        "started_at_utc": "2026-11-30T01:38:45.712787+00:00",
+        "usage_record_index": 0
+      },
+      {
+        "kind": "review",
+        "model": "gpt-5.4-mini",
+        "started_at_utc": "2026-11-30T01:39:00.852713+00:00",
+        "usage_record_index": 1
+      }
+    ],
+    "accounting_status": "complete",
+    "known_subtotal_usd": 0.02617845,
+    "estimated_total_usd": 0.02617845,
     "note": "단가 기준일은 price_checked_on. 실제 청구액 아님. 세금·환전 제외. 응답 없는 요청은 비용 확인 불가."
   }
 }
