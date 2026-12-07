@@ -28,6 +28,8 @@
   var consultPopup = document.getElementById('consult-popup');
   if (consultPopup) {
     function closeConsultPopup() { consultPopup.close(); }
+    var consultCta = consultPopup.querySelector('.consult-cta');
+    if (consultCta) consultCta.addEventListener('click', closeConsultPopup); /* 모달이 해피톡 채팅창을 가리지 않게 닫는다 */
     consultPopup.querySelectorAll('[data-consult-close]').forEach(function (button) {
       button.addEventListener('click', closeConsultPopup);
     });

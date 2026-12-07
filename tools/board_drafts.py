@@ -17,7 +17,7 @@ from board_writing_brief import WRITING_BRIEF_RULES
 ROOT = Path(__file__).resolve().parents[1]
 AUTHOR = '한국상품권거래소 운영팀'
 DOMAIN = 'https://kv-gift.co.kr'
-CHAT = 'https://koreagiftcard.channel.io/home?page=board-guide'
+CHAT = '#'  # 2026-12-07 해피톡 전환: 독립 채팅 URL 없음, 상담 링크는 a[data-ht-page] 방식
 BOARDS = {key: value['name'] for key, value in PROFILES.items()}
 TEMPLATE = 'board/general_notice/42.html'
 KST = dt.timezone(dt.timedelta(hours=9))
